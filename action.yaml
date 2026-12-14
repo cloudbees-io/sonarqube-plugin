@@ -111,7 +111,7 @@ runs:
 
    
     - name: Run sonarqube compliance plugin
-      uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-sonarqube-scanner:87ca532f4d01735451bfe196c1555e5ebc7d39e8
+      uses: docker://public.ecr.aws/l7o7z1g8/actions/assets-sonarqube-scanner:1255b2e6807989efce83672d0ebd4f86cffc7c46
       continue-on-error: true
       env:
           SONARQUBE_PROPS: '{"url": "${{ inputs.url }}" , "username": "${{ inputs.username }}", "password": "${{ inputs.password }}", "token": "${{ inputs.token }}"}'
